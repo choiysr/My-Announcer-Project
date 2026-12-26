@@ -202,7 +202,7 @@ public class BCBoardController {
      * public ResponseEntity<byte[]> makeAudio(BCBoardDTO dto) {
      * 
      * String kakaoUrl = "https://kakaoi-newtone-openapi.kakao.com/v1/synthesize";
-     * String authKey = "KakaoAK 51b790b9e32597330a3825d667ef2c35"; String xmlString
+     * String authKey = "KakaoAK YOUR_KEY"; String xmlString
      * = "<speak>"; final String womanVoice = "<voice name=\"WOMAN_READ_CALM\">";
      * final String manVoice = "<voice name=\"MAN_READ_CALM\">"; RestTemplate
      * restTemplate = new RestTemplate();
